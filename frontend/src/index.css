@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+@layer base {
+  html {
+    font-family: sans-serif;
+  }
+
+  body {
+    background-color: rgb(241, 245, 241);
+    overflow-x: hidden;
+  }
+}
+@layer components {
+  .btn-primary {
+    @apply w-full text-sm bg-gradient-to-r from-blue-600 to-purple-600 text-white p-3 rounded-lg my-1 hover:scale-105 transition-all duration-300 shadow-md font-medium;
+  }
+
+  .input-box {
+    @apply w-full text-sm bg-white border border-gray-200 px-5 py-3 rounded-lg mb-4 outline-none shadow-sm focus:ring-2 focus:ring-blue-400;
+  }
+
+  .icon-btn {
+    @apply text-xl text-gray-400 cursor-pointer hover:text-blue-500 transition duration-200;
+  }
+
+  .input-label {
+    @apply text-xs text-gray-500 font-semibold tracking-wide;
+  }
+}
